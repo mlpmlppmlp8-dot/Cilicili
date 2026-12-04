@@ -1,0 +1,6 @@
+{
+  "name": "CiliCili",
+  "description": "基于 Bilibili 开放接口的简洁视频客户端，支持视频播放、搜索、收藏、历史记录、倍速、全屏、画面比例、清晰度切换与夜间护眼模式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
